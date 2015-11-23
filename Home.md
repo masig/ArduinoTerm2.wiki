@@ -1,8 +1,8 @@
-Arduino Project (Term 2)
+**Arduino Project (Term 2)**
 
-Team: 
+*Team:*
 - Gabriel Masi (OGGabe)
 - Alessio Cusmano (OGCusmano)
 - Willem Dugas (OGDugas)
 
-Project Proposal:
+*Project Proposal:*
