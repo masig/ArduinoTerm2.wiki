@@ -1,6 +1,1 @@
-**Arduino Project (Term 2)**
-
-*Team:*
-- Gabriel Masi (OGGabe)
-- Alessio Cusmano (OGCusmano)
-- Willem Dugas (OGDugas)
+As first timers in the Arduino coding world, the "OG Squad" will attempt to remake the code for our new wing rooms' projector as well as make improvements and new modes to enhance the classroom experience.
