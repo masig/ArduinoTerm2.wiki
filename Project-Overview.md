@@ -1,1 +1,1 @@
-Projector
+As first timers in the Arduino coding world, we will attempt to remake the code for our new wing rooms' projector as well as make improvements and new modes to enhance the classroom experience.
