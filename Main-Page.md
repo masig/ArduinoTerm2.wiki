@@ -1,4 +1,3 @@
-
 **Arduino Project (Term 2)**
 
 *Team:*
