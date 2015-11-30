@@ -16,11 +16,11 @@ Materials:
   1. ArduinoUno board;
   2. Breadboard; 
   3. Cable (Female and Male)
-  Humidity sensor
-  Temperature sensor
-  1-2 four digital tubes
-  Arduino remote
-  Resistors
-  USB Cable
-  Computer to program the board
-  Switches (with caps)
+  4. Humidity sensor
+  5. Temperature sensor
+  6. 1-2 four digital tubes
+  7. Arduino remote
+  8. Resistors
+  9. USB Cable
+  10. Computer to program the board
+  11. Switches (with caps)
