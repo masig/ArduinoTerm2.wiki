@@ -13,8 +13,8 @@ As we become more familiar with the language of C, we will move on to attack lar
 ***
 
 Materials:
-  1. ArduinoUno board;
-  2. Breadboard; 
+  1. ArduinoUno board
+  2. Breadboard
   3. Cable (Female and Male)
   4. Humidity sensor
   5. Temperature sensor
@@ -22,5 +22,6 @@ Materials:
   7. Arduino remote
   8. Resistors
   9. USB Cable
-  10. Computer to program the board
+  10. Computer (program board)
   11. Switches (with caps)
+
