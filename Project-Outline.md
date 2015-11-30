@@ -27,13 +27,23 @@ Materials:
 
 ***
 
+**Arduino Project #1**
+
+***
+
+Group members: Alessio Cusmano, Willem Dugas and Gabriel Masi
+
+***
+
 Procedure:
-  1.
-  2.
+ 1. Projector: 
+  1. Code the Arduino as to when a button is pressed power is sent to the projector so it turns on.
+  2. Revise any problems with code and finalize as to where there are no bugs.
+ 2. Temperature:
+  1. Make the temperature detector detect the temperature of the room
+  2. Make the input of information become an output in the four digital tube display.
   3.
-  4.
-  5.
-  6. 
+  4. 
   7.
   8.
   9.
