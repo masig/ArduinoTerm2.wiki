@@ -4,5 +4,3 @@
 - Gabriel Masi (OGGabe)
 - Alessio Cusmano (OGCusmano)
 - Willem Dugas (OGDugas)
-
-ヽ༼ຈل͜ຈ༽ﾉ
