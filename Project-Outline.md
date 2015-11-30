@@ -22,6 +22,6 @@ Materials:
   7. Arduino remote
   8. Resistors
   9. USB Cable
- 10. Computer to program the board
- 11. Switches (with caps)
+  10. Computer to program the board
+  11. Switches (with caps)
 
