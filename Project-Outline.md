@@ -37,3 +37,5 @@ Procedure:
  3.  Humidity:
   1. Make the humidity detector detect the humidity inside the room.
   2. Make the input of information become an output on either the same or a different digital tube if we can get it to output on the same tube.
+
+***
