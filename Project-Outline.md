@@ -27,14 +27,6 @@ Materials:
 
 ***
 
-**Arduino Project #1**
-
-***
-
-Group members: Alessio Cusmano, Willem Dugas and Gabriel Masi
-
-***
-
 Procedure:
  1. Projector: 
   1. Code the Arduino as to when a button is pressed power is sent to the projector so it turns on.
