@@ -33,10 +33,7 @@ Procedure:
   2. Revise any problems with code and finalize as to where there are no bugs.
  2. Temperature:
   1. Make the temperature detector detect the temperature of the room
-  2. Make the input of information become an output in the four digital tube display.
-  3.
-  4. 
-  7.
-  8.
-  9.
-  10.
+  2. Make the input of information become an output in the four digital tube display.  
+3.  Humidity:
+  1. Make the humidity detector detect the humidity inside the room.
+  2. Make the input of information become an output on either the same or a different digital tube if we can get it to output on the same tube.
