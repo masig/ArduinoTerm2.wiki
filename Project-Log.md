@@ -1,3 +1,5 @@
-03/12/2015 - 1:13 pm (LED light turns on)
+03/12/2015 - 1:13 pm [LED light turns on]
 
-03/12/2015 - 1:15 pm (LED light blinks)
+03/12/2015 - 1:15 pm [LED light blinks]
+
+03/12/2015 - 1:19 pm [2 LED lights blink (red and green)]
