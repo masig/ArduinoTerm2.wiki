@@ -36,7 +36,7 @@ Procedure:
   1. Program the temperature detector to detect room temperature.
   2. Make the input of information become an output in the four digital tube display.  
  3.  Humidity:
-  1. Make the humidity detector detect the humidity inside the room.
+  1. Program the humidity detector to detect room humidity.
   2. Make the input of information become an output on either the same or a different digital tube if we can get it to output on the same tube.
 
 ***
