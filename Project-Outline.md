@@ -20,6 +20,7 @@ Materials:
 * Humidity sensor
 * Temperature sensor
 * 1-2 four digital tubes
+* Potentiometer
 * Arduino remote
 * Resistors
 * USB Cable
