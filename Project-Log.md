@@ -11,3 +11,4 @@
 05/01/2016 - 12:58 PM [LCD display turned on]
 
 05/1/2016 - 8:49 AM [3 LEDs turned on and off with use of two buttons]
+***
