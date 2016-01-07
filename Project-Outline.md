@@ -41,5 +41,3 @@ Procedure:
   2. Make the input of information become an output on either the same or a different digital tube if we can get it to output on the same tube.
 
 ***
-
-![](https://drive.google.com/a/alumni.loyola.ca/file/d/0BybB2PixhRmoWm1CTzFWTEk2STQ/view?usp=sharing)
