@@ -10,3 +10,8 @@ LCD Displays (Blue and Yellow) with I2C/TWI Interface
 
 https://arduino-info.wikispaces.com/LCD-Blue-I2C
 ***
+
+One Button Turns a Button On & Off
+
+http://danthompsonsblog.blogspot.ca/2011/12/arduino-push-button-onoff-example.html
+***
