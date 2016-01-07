@@ -8,7 +8,7 @@
 ***
 09/12/2015 - 8:49 AM [LED is turned on and off with use of two buttons]
 ***
-_*****CHRISTMAS BREAK*****_
+_******CHRISTMAS BREAK******_
 ***
 05/01/2016 - 12:58 PM [LCD display turned on]
 
