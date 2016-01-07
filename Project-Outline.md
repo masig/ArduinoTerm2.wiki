@@ -41,3 +41,5 @@ Procedure:
   2. Make the input of information become an output on either the same or a different digital tube if we can get it to output on the same tube.
 
 ***
+
+![](https://drive.google.com/drive/folders/0BybB2PixhRmoMkgyS290Wk5uNUU)
