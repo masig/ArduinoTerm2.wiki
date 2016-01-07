@@ -42,4 +42,4 @@ Procedure:
 
 ***
 
-![](https://drive.google.com/drive/folders/0BybB2PixhRmoMkgyS290Wk5uNUU)
+![](https://drive.google.com/a/alumni.loyola.ca/file/d/0BybB2PixhRmoWm1CTzFWTEk2STQ/view?usp=sharing)
