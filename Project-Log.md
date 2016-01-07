@@ -14,5 +14,7 @@ _**--- CHRISTMAS BREAK ---**_
 
 05/1/2016 - 8:49 AM [3 LEDs turned on and off with use of two buttons]
 ***
-07/1/2016 - 2:41 PM [Turn On/Off LED using 1 button]
+07/1/2016 - 2:41 PM [Turn On/Off LED (on arduino) using 1 button]
+
+07/1/2016 - 2:52 PM [Turn On/Off LED light using 1 button]
 *** 
