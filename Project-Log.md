@@ -1,3 +1,6 @@
+*** 
+_**--- PROJECT #1 COMMENCEMENT ---**_
+***
 03/12/2015 - 1:13 PM [LED light turns on]
 
 03/12/2015 - 1:15 PM [LED light blinks]
@@ -18,5 +21,5 @@ _**--- CHRISTMAS BREAK ---**_
 
 07/1/2016 - 2:52 PM [Turn On/Off LED light using 1 button]
 *** 
-_**--- PROJECT COMPLETED ---**_
+_**--- PROJECT #1 COMPLETED ---**_
 ***
