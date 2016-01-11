@@ -18,3 +18,5 @@ _**--- CHRISTMAS BREAK ---**_
 
 07/1/2016 - 2:52 PM [Turn On/Off LED light using 1 button]
 *** 
+_**--- PROJECT COMPLETED ---**_
+***
