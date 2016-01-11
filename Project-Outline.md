@@ -14,16 +14,10 @@ Description:
 
 ***
 
-Materials:
+**PROJECT #1 - PROJECTOR:** Materials
 * ArduinoUno board
 * Breadboard (small)
 * Cable (female and male)
-* Humidity sensor
-* Temperature sensor
-* 1-2 four digital tubes
-* Potentiometer
-* Arduino remote
-* Resistors
 * USB Cable
 * Computer (program board)
 * Switches (with caps)
