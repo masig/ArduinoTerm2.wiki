@@ -22,6 +22,9 @@ Description:
 * Computer (program board)
 * Switches (with caps)
 
+**PROJECT #2 - LCD PANEL: Materials**
+* 
+
 ***
 
 Procedure:
