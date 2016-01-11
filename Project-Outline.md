@@ -14,7 +14,7 @@ Description:
 
 ***
 
-**PROJECT #1 - PROJECTOR:** Materials
+**PROJECT #1 - PROJECTOR: Materials**
 * ArduinoUno board
 * Breadboard (small)
 * Cable (female and male)
