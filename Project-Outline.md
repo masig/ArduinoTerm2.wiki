@@ -30,7 +30,10 @@ Description:
 Procedure:
  1. Projector: 
   1. Code the Arduino so that when a button is pressed, power is sent to the projector in order for it to turn on.
-  2. Correct any bugs and finalize the code.
+  2. LED attached from pin 13 to ground.
+  3. Pushbutton attached from pin 2 to +5V
+  4. 10K resistors attached from pin 2 to ground
+
  2. LCD Panel:
   1. 
   2.  
