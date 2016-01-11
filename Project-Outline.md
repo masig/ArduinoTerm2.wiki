@@ -1,4 +1,4 @@
-**Arduino Project #1**
+**Arduino Project #1 & #2**
 
 ***
 
@@ -28,11 +28,8 @@ Procedure:
  1. Projector: 
   1. Code the Arduino so that when a button is pressed, power is sent to the projector in order for it to turn on.
   2. Correct any bugs and finalize the code.
- 2. Temperature:
-  1. Program the temperature detector to detect room temperature.
-  2. Make the input of information become an output in the four digital tube display.  
- 3.  Humidity:
-  1. Program the humidity detector to detect room humidity.
-  2. Make the input of information become an output on either the same or a different digital tube if we can get it to output on the same tube.
+ 2. LCD Panel:
+  1. 
+  2.  
 
 ***
