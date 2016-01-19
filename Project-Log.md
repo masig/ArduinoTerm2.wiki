@@ -23,6 +23,5 @@ _**--- CHRISTMAS BREAK ---**_
 *** 
 _**--- PROJECT #1 COMPLETED ---**_
 ***
-*** 
 _**--- PROJECT #2 COMMENCEMENT ---**_
 ***
