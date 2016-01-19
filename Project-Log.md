@@ -25,6 +25,6 @@ _**--- PROJECT #1 COMPLETED ---**_
 ***
 _**--- PROJECT #2 COMMENCEMENT ---**_
 ***
-19/1/2016 - 1:12 PM [LCD functional, generic text displayed]
+19/1/2016 - 1:12 PM [LCD functional, generic text displayed (one row)]
 
-19/1/2016 - 1:15 PM [LCD functional, personalized text displayed]
+19/1/2016 - 1:15 PM [LCD functional, personalized text displayed (one row)]
