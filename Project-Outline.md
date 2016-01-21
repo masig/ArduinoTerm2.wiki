@@ -25,7 +25,12 @@ Description:
 * Switches (with caps)
 
 **PROJECT #2 - LCD PANEL: Materials**
-* 
+* ArduinoUno board
+* LCD panel
+* USB Cable
+* Computer (program board)
+
+**PROJECT #3 - TEMPERATURE and HUMIDITY SENSOR: Materials**
 
 ***
 
