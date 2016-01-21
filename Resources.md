@@ -18,3 +18,4 @@ https://arduino-info.wikispaces.com/DHT11-Humidity-TempSensor
 Wiring up DHT11 Temp & Humidity sensor to the Arduino
 
 http://www.hobbyist.co.nz/?q=documentations/wiring-up-dht11-temp-humidity-sensor-to-your-arduino
+***
