@@ -1,7 +1,5 @@
 **Arduino Project #1 - #3**
 
-***
-
 Group members: Alessio Cusmano, Willem Dugas and Gabriel Masi
 
 ***
