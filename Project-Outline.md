@@ -1,4 +1,4 @@
-**Arduino Project #1-#3**
+**Arduino Project #1 - #3**
 
 ***
 
