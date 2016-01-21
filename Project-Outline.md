@@ -25,5 +25,14 @@ Group members: Alessio Cusmano, Willem Dugas and Gabriel Masi
 * Computer (program board)
 
 **PROJECT #3 - TEMPERATURE and HUMIDITY SENSOR: Materials**
+* ArduinoUno board
+* Breadboard (small)
+* Temperature-Humidity Sensor
+* LCD panel
+* Cable (female and male)
+* (2) 220 ohm resistors
+* Green LED light
+* USB Cable
+* Computer (program board)
 
 ***
