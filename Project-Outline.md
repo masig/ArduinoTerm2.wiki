@@ -6,7 +6,7 @@ Group members: Alessio Cusmano, Willem Dugas and Gabriel Masi
 
 ***
 
-_DESCRIPTION:_
+**_DESCRIPTION:_**
 
 **PROJECT #1 - PROJECTOR:** As first timers in the Arduino coding world, the "OG Squad" will recode our new wing rooms' projector in order to increase functionality. Therefore, allowing projectors to turn on and off using one button.
 
@@ -16,9 +16,9 @@ _DESCRIPTION:_
 
 ***
 
-_MATERIALS_
+**_MATERIALS_**
 
-**PROJECT #1 - PROJECTOR: Materials**
+**PROJECT #1 - PROJECTOR**
 * ArduinoUno board
 * Breadboard (small)
 * Cable (female and male)
@@ -36,7 +36,7 @@ _MATERIALS_
 
 ***
 
-_PROCEDURE:_
+**_PROCEDURE:_**
 
  1. Projector: 
   1. Code the Arduino so that when a button is pressed, power is sent to the projector in order for it to turn on.
