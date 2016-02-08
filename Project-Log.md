@@ -31,5 +31,3 @@ _**--- PROJECT #2 COMMENCEMENT ---**_
 *** 
 _**--- PROJECT #2 COMPLETED ---**_
 ***
-_**--- PROJECT #3 COMMENCEMENT ---**_
-***
